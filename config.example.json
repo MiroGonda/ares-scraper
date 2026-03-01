@@ -1,0 +1,17 @@
+{
+  "credentials": {
+    "google_email": "your-email@frostdesigngroup.com",
+    "google_password": "your-password-here"
+  },
+  "project": {
+    "target_project": "GCash: UI Staff Augmentation 2024-2026"
+  },
+  "paths": {
+    "cookies_file": "~/GoogleDrive/My Drive/.ares_cookies.json",
+    "output_folder": "~/GoogleDrive/My Drive/ARES_Data"
+  },
+  "browser": {
+    "headless": false,
+    "timeout": 30000
+  }
+}

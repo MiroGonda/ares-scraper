@@ -1,0 +1,18 @@
+{
+  "credentials": {
+    "google_email": "miro.gonda@frostdesigngroup.com",
+    "google_password": "MichaelRG24@Frost29"
+  },
+  "project": {
+    "target_project": "GCash: UI Staff Augmentation 2024-2026"
+  },
+  "paths": {
+    "cookies_file": "~/GoogleDrive/My Drive/.ares_cookies.json",
+    "output_folder": "~/GoogleDrive/My Drive/ARES_Data"
+  },
+  "browser": {
+    "headless": false,
+    "timeout": 30000
+  }
+}
+
